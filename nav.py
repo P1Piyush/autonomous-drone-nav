@@ -1,0 +1,1 @@
+print("Calculating A* 3D trajectory for UAV navigation...")
